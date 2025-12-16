@@ -36,7 +36,7 @@ const ShipTo = ({
     district: null,
     ward: null,
   });
-  //check push
+
   // Load provinces on mount
   useEffect(() => {
     let cancelled = false;
